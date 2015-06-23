@@ -1,0 +1,235 @@
+[Source code: raas/javascript](https://github.com/VenRaaS/raas/tree/master/javascript)
+
+# API Definition:
+## (A)create : Create a defined action log with data of key-value object. 
+`venraas.tracking('${action}|create',${key-value object});`
+
+If you dont want to sent log automatically, the ${key-value object} should like this:
+`{
+'autosend':false,
+....
+}`
+
+## (B)add: Add other key-value pairs for ${action} log 
+`venraas.tracking('${action}|add',${key-value object});`
+
+## (C) add_rec: A page could have more than one recom'd list, you can add each recom'd information by this way:
+```
+venraas.tracking('${action}|add_rec',{
+'id':'${recomd id_#}',
+'method':'${recomd method_#}',
+'list':'${item_#};${item_#};${item_#};...'
+});
+```
+
+## (D) send: If your autosend config is false, you can use 'send' to submit a log by yourself. 
+submit the ${action} log: 
+
+`venraas.tracking('${action}|send');`
+
+OR 
+
+submit all logs:
+
+`venraas.tracking('send');`
+
+## (E) ecTransaction: create the transaction and item list for a log
+add the transaction for ${action} log
+
+```
+venraas.ecTransaction('${action}|add',{
+'id':'${action id if exists}'
+});
+```
+add more than one products/goods into this transaction.
+```
+venraas.ecTransaction('${action}|add_item',{
+'id':'${product/goods id}',
+'rec':'${click product/goods from recommendation id}', 
+'method':'${method of recommendation id}'
+});
+```
+
+# Usage:
+## (1)for main page without recommendation logs
+### (1-1)Create a main page log and auto. send it.
+```
+venraas.tracking('pageload|create',{
+'uid':'${customer's id}', 
+'cc_session':'${customer's session}',
+'cc_guid':'${customer's global unique id}',
+'page_type':'main',
+'device':'${customer's device type}',
+'web':'${web service id}'
+});
+```
+
+### (1-2)Create a main page log 
+```
+venraas.tracking('pageload|create',{
+'autosend':false,
+'uid':'${customer's id}', 
+'cc_session':'${customer's session}',
+'cc_guid':'${customer's global unique id}',
+'page_type':'main'
+});
+```
+### and add another key-value , 
+```
+venraas.tracking('pageload|add',{
+'device':'${customer's device type}',
+'web':'${web service id}'
+}
+);
+```
+
+### then send it. 
+```
+venraas.tracking('pageload|send');
+```
+
+
+## (2)for main page with recommendation logs
+### Create a main page log 
+```
+venraas.tracking('pageload|create',{
+'autosend':false,
+'uid':'${client id}', 
+'cc_session':'${client session}',
+'cc_guid':'${client global unique id}',
+'page_type':'main',
+'device':'${client device type}',
+'web':'${web service id}'
+});
+```
+### and add two recommendation ids, 
+```
+venraas.tracking('pageload|add_rec',{
+'id':'${recomd id_1}',
+'method':'${recomd method_1}',
+'list':'${item_1};${item_2};${item_3};...'
+});
+
+venraas.tracking('pageload|add_rec',{
+'id':'${recomd id_2}',
+'method':'${recomd method_2}',
+'list':'${item_4};${item_5};${item_6};...'
+});
+```
+### then send it. 
+```
+venraas.tracking('pageload|send');
+```
+
+## (3)for category page
+### Create a category page log and auto. send it.
+```
+venraas.tracking('pageload|create',{
+'uid':'${client id}',
+'cc_session':'${client session}',
+'cc_guid':'${client global unique id}',
+'page_type':'categ',
+'categ_code':'${category id}',
+'device':'${client device type}',
+'web':'${web service id}'
+});
+```
+
+## (4)for product/good's page
+### Create a product/good's page log and auto. send it.
+```
+venraas.tracking('pageload|create',{
+'uid':'${client id}',
+'cc_session':'${client session}',
+'cc_guid':'${client global unique id}',
+'page_type':'product',
+'categ_code':'${category id}',
+'gid':'${product/goods id}',
+'from_rec':'${click from recommendation id}',
+'device':'${client device type}',
+'web':'${web service id}'
+});
+```
+
+## (5)for the button of adding item into shopping cart
+### Create a log for clicking the button to add a product/good into shopping cart. Then auto. send it.
+```
+venraas.tracking('cartadd|create',{
+'uid':'${client id}',
+'cc_session':'${client session}',
+'cc_guid':'${client global unique id}',
+'page_type':'${this page type}',
+'categ_code':'${category id}',
+'gid':'${product/goods id}',
+'from_rec':'${click product/goods from recommendation id}',
+'device':'${client device type}',
+'web':'${web service id}'
+});
+```
+
+## (6)for shopping cart page
+### Create a shopping cart page log and
+```
+venraas.tracking('cartload|create',{
+'autosend':false,
+'uid':'${client id}',
+'cc_session':'${client session}',
+'cc_guid':'${client global unique id}',
+'page_type':'cart',
+'device':'${client device type}',
+'web':'${web service id}'
+}
+);
+```
+### add the transaction for cart log
+```
+venraas.ecTransaction('cartload|add',{
+'id':'${cart id if exists}'
+});
+```
+### add a product/goods into this transaction.
+```
+venraas.ecTransaction('cartload|add_item',{
+'id':'${product/goods id}', 
+'rec':'${click product/goods from recommendation id}', 
+'method':'${method of recommendation id}'
+}
+);
+```
+### then send it. 
+```
+venraas.tracking('cartload|send');
+```
+
+## (７)for order(checkout finished ) page
+### Create a order page log and
+```
+venraas.tracking('orderload|create',{
+'autosend':false,
+'uid':'${client id}',
+'cc_session':'${client session}',
+'cc_guid':'${client global unique id}',
+'page_type':'order',
+'device':'${client device type}',
+'web':'${web service id}'
+}
+);
+```
+### add the transaction for order log
+```
+venraas.ecTransaction('orderload|add',{
+'id':'${order id if exists}'
+});
+```
+### add a product/goods into this transaction.
+```
+venraas.ecTransaction('orderload|add_item',{
+'id':'${product/goods id}',
+'rec':'${click product/goods from recommendation id}', 
+'method':'${method of recommendation id}'
+});
+```
+### then send it. 
+```
+venraas.tracking('orderload|send');
+```
