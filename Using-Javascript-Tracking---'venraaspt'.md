@@ -1,6 +1,29 @@
-[Source code: raas/javascript](https://github.com/VenRaaS/raas/tree/master/javascript)
 
 # API Definition:
+## Initial Option: If you allow third party cookie to setting a small uuid string in client side from venraas service, then you can initial uuid in your portal page, like this:
+<pre><code>
+(function() { 
+ 
+  var myVenraasCode = function() {
+   // Here callback, do venraas log here
+   venraas.init_uuid();
+   ....
+   ....};
+...
+</code></pre>
+Or
+<pre><code>
+(function() { 
+ 
+  var myVenraasCode = function() {
+   // Here callback, do venraas log here
+   venraas.init_uuid("bt_0_192_01_e1");
+   ....
+   ....};
+...
+</code></pre>
+a hidden iframe will append on html body as a child, or your specific html tag which id='bt_0_192_01_e1'.
+
 ## (A)create : Create a defined action log with data of key-value object. 
 `venraas.tracking('${action}|create',${key-value object});`
 
