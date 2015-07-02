@@ -78,11 +78,11 @@ venraas.ecTransaction('${action}|add_item',{
 ### (1-1)Create a main page log and auto. send it.
 ```
 venraas.tracking('pageload|create',{
-'uid':'${customer's id}', 
-'cc_session':'${customer's session}',
-'cc_guid':'${customer's global unique id}',
+'uid':'${client id}', 
+'cc_session':'${ session}',
+'cc_guid':'${global unique id}',
 'page_type':'p',
-'device':'${customer's device type}',
+'device':'${device type}',
 'web':'${web service id}'
 });
 ```
@@ -91,16 +91,16 @@ venraas.tracking('pageload|create',{
 ```
 venraas.tracking('pageload|create',{
 'autosend':false,
-'uid':'${customer's id}', 
-'cc_session':'${customer's session}',
-'cc_guid':'${customer's global unique id}',
+'uid':'${client id}', 
+'cc_session':'${session}',
+'cc_guid':'${global unique id}',
 'page_type':'p'
 });
 ```
 ### and add another key-value , 
 ```
 venraas.tracking('pageload|add',{
-'device':'${customer's device type}',
+'device':'${device type}',
 'web':'${web service id}'
 }
 );
@@ -118,10 +118,10 @@ venraas.tracking('pageload|send');
 venraas.tracking('pageload|create',{
 'autosend':false,
 'uid':'${client id}', 
-'cc_session':'${client session}',
-'cc_guid':'${client global unique id}',
+'cc_session':'${session}',
+'cc_guid':'${global unique id}',
 'page_type':'p',
-'device':'${client device type}',
+'device':'${device type}',
 'web':'${web service id}'
 });
 ```
@@ -149,11 +149,11 @@ venraas.tracking('pageload|send');
 ```
 venraas.tracking('pageload|create',{
 'uid':'${client id}',
-'cc_session':'${client session}',
-'cc_guid':'${client global unique id}',
+'cc_session':'${session}',
+'cc_guid':'${ global unique id}',
 'page_type':'cap',
 'categ_code':'${category id}',
-'device':'${client device type}',
+'device':'${device type}',
 'web':'${web service id}'
 });
 ```
@@ -163,13 +163,13 @@ venraas.tracking('pageload|create',{
 ```
 venraas.tracking('pageload|create',{
 'uid':'${client id}',
-'cc_session':'${client session}',
-'cc_guid':'${client global unique id}',
+'cc_session':'${session}',
+'cc_guid':'${global unique id}',
 'page_type':'gop',
 'categ_code':'${category id}',
 'gid':'${product/goods id}',
 'from_rec':'${click from recommendation id}',
-'device':'${client device type}',
+'device':'${device type}',
 'web':'${web service id}'
 });
 ```
@@ -179,13 +179,13 @@ venraas.tracking('pageload|create',{
 ```
 venraas.tracking('cartadd|create',{
 'uid':'${client id}',
-'cc_session':'${client session}',
-'cc_guid':'${client global unique id}',
+'cc_session':'${session}',
+'cc_guid':'${global unique id}',
 'page_type':'${this page type}',
 'categ_code':'${category id}',
 'gid':'${product/goods id}',
 'from_rec':'${click product/goods from recommendation id}',
-'device':'${client device type}',
+'device':'${device type}',
 'web':'${web service id}'
 });
 ```
@@ -196,10 +196,10 @@ venraas.tracking('cartadd|create',{
 venraas.tracking('cartload|create',{
 'autosend':false,
 'uid':'${client id}',
-'cc_session':'${client session}',
-'cc_guid':'${client global unique id}',
+'cc_session':'${session}',
+'cc_guid':'${global unique id}',
 'page_type':'scp',
-'device':'${client device type}',
+'device':'${device type}',
 'web':'${web service id}'
 }
 );
@@ -231,9 +231,9 @@ venraas.tracking('orderload|create',{
 'autosend':false,
 'uid':'${client id}',
 'cc_session':'${client session}',
-'cc_guid':'${client global unique id}',
+'cc_guid':'${global unique id}',
 'page_type':'orp',
-'device':'${client device type}',
+'device':'${device type}',
 'web':'${web service id}'
 }
 );
