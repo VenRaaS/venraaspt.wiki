@@ -162,6 +162,7 @@ venraas.tracking('pageload|create',{
 ### Create a product/good's page log and auto. send it.
 ```
 venraas.tracking('pageload|create',{
+'autosend':false,
 'uid':'${client id}',
 'cc_session':'${session}',
 'cc_guid':'${global unique id}',
@@ -172,6 +173,15 @@ venraas.tracking('pageload|create',{
 'device':'${device type}',
 'web':'${web service id}'
 });
+
+venraas.tracking('pageload|add_rec',{
+'id':'${recomd id_1}',
+'method':'${recomd method_1}',
+'list':'${item_1};${item_2};${item_3};...'
+});
+
+venraas.tracking('pageload|send');
+
 ```
 
 ## (5)for the button of adding item into shopping cart
