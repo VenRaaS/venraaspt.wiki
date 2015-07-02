@@ -81,7 +81,7 @@ venraas.tracking('pageload|create',{
 'uid':'${customer's id}', 
 'cc_session':'${customer's session}',
 'cc_guid':'${customer's global unique id}',
-'page_type':'main',
+'page_type':'p',
 'device':'${customer's device type}',
 'web':'${web service id}'
 });
@@ -94,7 +94,7 @@ venraas.tracking('pageload|create',{
 'uid':'${customer's id}', 
 'cc_session':'${customer's session}',
 'cc_guid':'${customer's global unique id}',
-'page_type':'main'
+'page_type':'p'
 });
 ```
 ### and add another key-value , 
@@ -120,7 +120,7 @@ venraas.tracking('pageload|create',{
 'uid':'${client id}', 
 'cc_session':'${client session}',
 'cc_guid':'${client global unique id}',
-'page_type':'main',
+'page_type':'p',
 'device':'${client device type}',
 'web':'${web service id}'
 });
@@ -151,7 +151,7 @@ venraas.tracking('pageload|create',{
 'uid':'${client id}',
 'cc_session':'${client session}',
 'cc_guid':'${client global unique id}',
-'page_type':'categ',
+'page_type':'cap',
 'categ_code':'${category id}',
 'device':'${client device type}',
 'web':'${web service id}'
@@ -165,7 +165,7 @@ venraas.tracking('pageload|create',{
 'uid':'${client id}',
 'cc_session':'${client session}',
 'cc_guid':'${client global unique id}',
-'page_type':'product',
+'page_type':'gop',
 'categ_code':'${category id}',
 'gid':'${product/goods id}',
 'from_rec':'${click from recommendation id}',
@@ -198,7 +198,7 @@ venraas.tracking('cartload|create',{
 'uid':'${client id}',
 'cc_session':'${client session}',
 'cc_guid':'${client global unique id}',
-'page_type':'cart',
+'page_type':'scp',
 'device':'${client device type}',
 'web':'${web service id}'
 }
@@ -232,7 +232,7 @@ venraas.tracking('orderload|create',{
 'uid':'${client id}',
 'cc_session':'${client session}',
 'cc_guid':'${client global unique id}',
-'page_type':'order',
+'page_type':'orp',
 'device':'${client device type}',
 'web':'${web service id}'
 }
