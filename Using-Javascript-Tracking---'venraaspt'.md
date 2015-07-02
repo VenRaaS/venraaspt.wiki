@@ -225,7 +225,7 @@ venraas.tracking('cartload|send');
 ```
 
 ## (７)for order(checkout finished ) page
-### Create a order page log and
+### Create an order page log and
 ```
 venraas.tracking('orderload|create',{
 'autosend':false,
