@@ -168,7 +168,7 @@ venraas.tracking('pageload|create',{
 'page_type':'gop',
 'categ_code':'${category id}',
 'gid':'${product/goods id}',
-'from_rec':'${click from recommendation id}',
+'from_rec':'${this page is from referrer page’s recommendation id}',
 'device':'${device type}',
 'web':'${web service id}'
 });
@@ -184,7 +184,7 @@ venraas.tracking('cartadd|create',{
 'page_type':'${this page type}',
 'categ_code':'${category id}',
 'gid':'${product/goods id}',
-'from_rec':'${click product/goods from recommendation id}',
+'from_rec':'${this page is from referrer page’s recommendation id}',
 'device':'${device type}',
 'web':'${web service id}'
 });
