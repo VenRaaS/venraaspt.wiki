@@ -1,8 +1,23 @@
+### venraastool.recomd
+#### Syntax
+`recomd(paramJson, cbf)`
+* **paramJson**  
+  The value to convert to a JSON string
+* **cbf**  
+  A function to be executed once the client is getting the response.
+#### Example
+```
+```
+
 ### venraastool.goods_keywords
 #### Syntax 
 `goods_keywords(paramJson, cbf)`
 * **paramJson**  
-  The value to convert to a JSON string
+  The object to be sent control response result.
+  * **token**  
+  The company code name.
+  * **gid**  
+  The target goods ID to be extracted.
 * **cbf**  
   A function to be executed once the client is getting the response.
 #### Example
