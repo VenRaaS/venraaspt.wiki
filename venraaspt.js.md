@@ -17,7 +17,7 @@
 * **paramJson**  
   The object to be sent that controls response result.
   * **token**  
-  The company code name.
+  The short code stands for a company.
   * **gid**  
   The target goods ID to be extracted.
 * **cbf**  
