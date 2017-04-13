@@ -1,17 +1,3 @@
-### venraastool.recomd
-#### Syntax
-`venraastool.recomd(paramJson, cbf)`
-* **paramJson**  
-  The object to be sent that controls recommendation result.
-  * **token**  
-  The short code stands for a company.
-
-* **cbf**  
-  A function to be executed once the client is getting the response.
-#### Example
-```
-TODO...
-```
 
 ### venraastool.goods_keywords
 #### Syntax 
@@ -32,3 +18,18 @@ p.gid='5742934';
 
 venraastool.goods_keywords(p, function(r){ console.log(r); });
 ``` 
+
+### venraastool.recomd
+#### Syntax
+`venraastool.recomd(paramJson, cbf)`
+* **paramJson**  
+  The object to be sent that controls recommendation result.
+  * **token**  
+  The short code stands for a company.
+
+* **cbf**  
+  A function to be executed once the client is getting the response.
+#### Example
+```
+TODO...
+```
