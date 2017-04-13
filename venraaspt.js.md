@@ -13,7 +13,7 @@
 #### Syntax 
 `goods_keywords(paramJson, cbf)`
 * **paramJson**  
-  The object to be sent control response result.
+  The object to be sent that controls response result.
   * **token**  
   The company code name.
   * **gid**  
