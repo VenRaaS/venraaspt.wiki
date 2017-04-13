@@ -31,6 +31,8 @@ venraastool.goods_keywords(p, function(r){ console.log(r); });
   * **uid**
   * **gid**
   * **categ_code**
+  * **goods_keywords**  
+    `[{"value":"灰","score":1.0},{"value":"男","score":1.0}]`
   * **device** 
   * **topk**
 * **cbf**  
