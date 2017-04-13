@@ -1,6 +1,6 @@
 ### venraastool.recomd
 #### Syntax
-`recomd(paramJson, cbf)`
+`venraastool.recomd(paramJson, cbf)`
 * **paramJson**  
   The object to be sent that controls recommendation result.
   * **token**  
@@ -10,6 +10,7 @@
   A function to be executed once the client is getting the response.
 #### Example
 ```
+TODO...
 ```
 
 ### venraastool.goods_keywords
