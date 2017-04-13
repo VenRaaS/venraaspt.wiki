@@ -2,7 +2,9 @@
 #### Syntax
 `recomd(paramJson, cbf)`
 * **paramJson**  
-  The value to convert to a JSON string
+  The object to be sent that controls recommendation result.
+  * **token**  
+  
 * **cbf**  
   A function to be executed once the client is getting the response.
 #### Example
