@@ -26,7 +26,13 @@ venraastool.goods_keywords(p, function(r){ console.log(r); });
   The object to be sent that controls recommendation result.
   * **token**  
   The short code stands for a company.
-
+  * **rec_type**
+  * **rec_pos**
+  * **uid**
+  * **gid**
+  * **categ_code**
+  * **device** 
+  * **topk**
 * **cbf**  
   A function to be executed once the client is getting the response.
 #### Example
