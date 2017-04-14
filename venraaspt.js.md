@@ -13,7 +13,7 @@
 #### Example
 ```
 var p = {};
-p.token='5guOvNnKn2';
+p.token='${TOKEN}';
 p.gid='5742934';
 
 venraastool.goods_keywords(p, function(r){ console.log(r); });
