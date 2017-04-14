@@ -44,13 +44,12 @@ venraastool.goods_keywords(p, function(r){ console.log(r); });
 ```
 var p = {};
 p.token = '${TOKEN}';
-p.rec_type = rec_type;
-p.rec_pos = rec_pos;
-p.uid = uid;
-p.gid = gid;
-p.categ_code = categ_code;
-p.device = device;
-p.topk = 10;	
+p.rec_type = 'AlsoView';
+p.rec_pos = 'gop';
+p.gid = '5742934';
+p.categ_code= '328208';
+p.device = 'pc';
+p.topk = 10;
 
 venraastool.recomd(p, function(r){ console.log(r); });
 ```
