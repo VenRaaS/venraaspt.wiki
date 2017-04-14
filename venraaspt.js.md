@@ -39,5 +39,15 @@ venraastool.goods_keywords(p, function(r){ console.log(r); });
   A function to be executed once the client is getting the response.
 #### Example
 ```
-TODO...
+var p = {};
+p.token = '${TOKEN}';
+p.rec_type = rec_type;
+p.rec_pos = rec_pos;
+p.uid = uid;
+p.gid = gid;
+p.categ_code = categ_code;
+p.device = device;
+p.topk = 10;	
+
+venraastool.recomd(p, function(r){ console.log(r); });
 ```
