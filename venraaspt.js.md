@@ -30,10 +30,15 @@ venraastool.goods_keywords(p, function(r){ console.log(r); });
   * **token**  
   The short code stands for a company.
   * **rec_type**
+  The recommendation type.
   * **rec_pos**
+  The recommendation position.
   * **uid**
+  Current user ID.
   * **gid**
+  The target goods ID to be extracted.
   * **categ_code**
+  The target goods category code.
   * **goods_keywords**  
     `[{"value":"灰","score":1.0},{"value":"男","score":1.0}]`
   * **device** 
