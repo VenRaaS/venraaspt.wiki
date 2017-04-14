@@ -29,20 +29,20 @@ venraastool.goods_keywords(p, function(r){ console.log(r); });
   The object to be sent that controls recommendation result.
   * **token**  
   The short code stands for a company.
-  * **rec_type**
+  * **rec_type**  
   The recommendation type.
-  * **rec_pos**
+  * **rec_pos**  
   The recommendation position.
-  * **uid**
+  * **uid**  
   Current user ID.
-  * **gid**
+  * **gid**  
   The target goods ID to be extracted.
-  * **categ_code**
+  * **categ_code**  
   The target goods category code.
-  * **goods_keywords**  
+  * **goods_keywords**    
     `[{"value":"灰","score":1.0},{"value":"男","score":1.0}]`
-  * **device** 
-  * **topk**
+  * **device**  
+  * **topk**  
 * **cbf**  
   A function to be executed once the client is getting the response.
 #### Example
