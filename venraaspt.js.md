@@ -1,6 +1,6 @@
 # TOC
 * [venraastool.goods_keywords](#venraastoolgoods_keywords)
-* [venraastool.recomd]()
+* [venraastool.recomd](#venraastoolrecomd)
 
 ### venraastool.goods_keywords
 #### Syntax 
