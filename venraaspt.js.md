@@ -41,7 +41,7 @@ venraastool.goods_keywords(p, function(r){ console.log(r); });
   The target goods category code.
   * **goods_keywords**    
     `[{"value":"灰","score":1.0},{"value":"男","score":1.0}]`
-  * **[device](venraas-user-guide/wiki/User-behavioral-tracking-(Page-tagging)#definition-of-device-type)**  
+  * **[device](https://github.com/VenRaaS/venraas-user-guide/wiki/User-behavioral-tracking-(Page-tagging)#definition-of-device-type)**  
   * **topk**  
 * **cbf**  
   A function to be executed once the client is getting the response.
