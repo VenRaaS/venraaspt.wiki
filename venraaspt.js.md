@@ -53,6 +53,7 @@ p.rec_type = 'AlsoView';
 p.rec_pos = 'gop';
 p.gid = '5742934';
 p.categ_code= '328208';
+p.goods_keywords = [{'value':'s','score':1.0}];
 p.device = 'pc';
 p.topk = 10;
 
