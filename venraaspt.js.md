@@ -39,8 +39,8 @@ venraastool.goods_keywords(p, function(r){ console.log(r); });
   The target goods ID to be extracted.
   * **categ_code**  
   The target goods category code.
-  * **goods_keywords**    
-    `[{"value":"灰","score":1.0},{"value":"男","score":1.0}]`
+  * **goods_keywords**  
+  An array of keyword objects which increase ranking score, e.g. `[{"value":"s","score":1.0}]`
   * **[device](https://github.com/VenRaaS/venraas-user-guide/wiki/User-behavioral-tracking-(Page-tagging)#definition-of-device-type)**  
   * **topk**  
 * **cbf**  
