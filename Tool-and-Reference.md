@@ -5,6 +5,7 @@
 * [Closure Compiler](https://closure-compiler.appspot.com/home)
   * [What is the Closure Compiler](https://developers.google.com/closure/compiler/)
 * [Online JavaScript minifier](https://skalman.github.io/UglifyJS-online/)
+* [JSJSCompress](https://jscompress.com/)
 
 ### Site reputation
 * [Site Safety Center](https://global.sitesafety.trendmicro.com/result.php)
