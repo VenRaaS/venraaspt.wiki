@@ -1,5 +1,6 @@
 ### Javascript
 * [FRONTEND DEVELOPMENT TUTORIALS](https://flaviocopes.com/tags/js/)
+* [JAVASCRIPT.INFO](https://javascript.info/promise-basics)
 
 ### Javascript minifying tools
 * [Closure Compiler](https://closure-compiler.appspot.com/home)
@@ -10,3 +11,4 @@
 ### Site reputation
 * [Site Safety Center](https://global.sitesafety.trendmicro.com/result.php)
 * [Safe Browsing site status](https://transparencyreport.google.com/safe-browsing/search?hl=en)
+
