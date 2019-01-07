@@ -1,6 +1,6 @@
 ### Javascript
 * [FRONTEND DEVELOPMENT TUTORIALS](https://flaviocopes.com/tags/js/)
-* [JAVASCRIPT.INFO](https://javascript.info/promise-basics)
+* [JAVASCRIPT.INFO - Promise](https://javascript.info/promise-basics)
 
 ### Javascript minifying tools
 * [Closure Compiler](https://closure-compiler.appspot.com/home)
