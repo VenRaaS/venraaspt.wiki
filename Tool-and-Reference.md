@@ -8,6 +8,9 @@
 * [Online JavaScript minifier](https://skalman.github.io/UglifyJS-online/)
 * [JSCompress](https://jscompress.com/)
 
+### Javascript syntax validator
+* [esprima](http://esprima.org/demo/validate.html)
+
 ### Site reputation
 * [Site Safety Center](https://global.sitesafety.trendmicro.com/result.php)
 * [Safe Browsing site status](https://transparencyreport.google.com/safe-browsing/search?hl=en)
