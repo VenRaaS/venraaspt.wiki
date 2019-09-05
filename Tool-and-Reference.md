@@ -14,4 +14,4 @@
 ### Javascript Concepts
 * [FRONTEND DEVELOPMENT TUTORIALS](https://flaviocopes.com/tags/js/)
 * [JAVASCRIPT.INFO - Promise](https://javascript.info/promise-basics)
-* [What the heck is the event loop anyway](https://youtu.be/8aGhZQkoFbQ)
+* [What the heck is the event loop anyway, Philip Roberts, JSConf](https://youtu.be/8aGhZQkoFbQ)
