@@ -14,5 +14,8 @@
 ### Javascript Concepts
 * [FRONTEND DEVELOPMENT TUTORIALS](https://flaviocopes.com/tags/js/)
 * [JAVASCRIPT.INFO - Promise](https://javascript.info/promise-basics)
+  * [Promises chaining](https://javascript.info/promise-chaining)
+  * [
+JavaScript Promises: an Introduction](https://developers.google.com/web/fundamentals/primers/promises#browser_support_polyfill)
   * [bluebird](https://github.com/petkaantonov/bluebird)
 * [What the heck is the event loop anyway, Philip Roberts, JSConf](https://youtu.be/8aGhZQkoFbQ)
